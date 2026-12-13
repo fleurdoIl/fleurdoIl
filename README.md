@@ -1,4 +1,8 @@
 <p align="center">
+ <a href="https://x.com/miskarisaa/status/2111708527521878234/photo/1">
+    <img width="300" src="https://files.catbox.moe/bsbwnr.png" alt="suguru silence">
+</p>
+<p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=312yzp3yd6l4gxi4phwep4bfwylm&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312yzp3yd6l4gxi4phwep4bfwylm&cover_image=true&theme=novatorem&show_offline=true&background_color=ffffff&interchange=true&profanity=false&hide_remaster=false&bar_color=000000&bar_color_cover=true">
   </a>
@@ -14,8 +18,8 @@ meㅤ&ㅤ<a href="https://github.com/s0ff0s0li/">@s0ff0s0li</a>ㅤ(˶˘ ³˘(´�
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://x.com/clownexxus/status/2066962923969273875?s=46&t=fdTDs6c0d2bnDxzj3mafhQ">
-        <img src="https://files.catbox.moe/6zjuqn.png" width="220">
+      <a href="https://x.com/miskarisaa/status/2111708527521878234/photo/1">
+        <img src="https://files.catbox.moe/kusanz.jpg" width="220">
       </a>
     </td>
     </td>
@@ -58,3 +62,7 @@ meㅤ&ㅤ<a href="https://github.com/s0ff0s0li/">@s0ff0s0li</a>ㅤ(˶˘ ³˘(´�
 <br>
 <br>
 <br>
+<p align="center">
+ <a href="https://x.com/miskarisaa/status/2111708527521878234/photo/1">
+    <img width="300" src="https://files.catbox.moe/bsbwnr.png" alt="suguru silence">
+</p>
