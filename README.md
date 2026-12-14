@@ -9,6 +9,7 @@
 <p align="center">
 meㅤ&ㅤ<a href="https://github.com/s0ff0s0li/">@s0ff0s0li</a>ㅤ(˶˘ ³˘(´͈ ᵕ `͈˶)
 </p>
+<br>
 <table align="center">
   <tr>
     <td>
@@ -19,6 +20,12 @@ meㅤ&ㅤ<a href="https://github.com/s0ff0s0li/">@s0ff0s0li</a>ㅤ(˶˘ ³˘(´�
       </details>
     </td>
 </table>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 <br>
 <br>
 <br>
