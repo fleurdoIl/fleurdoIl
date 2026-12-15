@@ -1,9 +1,4 @@
 <p align="center">
- <a href="https://x.com/miskarisaa/status/2111708527521878234/photo/1">
-    <img width="300" src="https://files.catbox.moe/bsbwnr.png" alt="suguru silence">
-</p>
-<br>
-<p align="center">
     <img width="450" src="https://files.catbox.moe/py2n55.png" alt="softar">
 </p>
 <p align="center">
