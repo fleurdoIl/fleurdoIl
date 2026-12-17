@@ -61,4 +61,4 @@ meㅤ&ㅤ<a href="https://github.com/s0ff0s0li/">@s0ff0s0li</a>ㅤ(˶˘ ³˘(´�
 <br>
 <br>
 <p align="center">
-<a href="https://fluffle.cc/geto-suguru">FLUFFLE</a>ㅤㅤ៸៸ㅤ<a href="https://geto-suguru.atabook.org/">ATABOOK</a>
+<a href="https://fluffle.cc/geto-suguru">FLUFFLE</a>ㅤㅤ(˵◝ ⩊  ◜˵マㅤ<a href="https://geto-suguru.atabook.org/">ATABOOK</a>
